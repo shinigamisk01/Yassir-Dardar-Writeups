@@ -1,2 +1,4 @@
+# A very important memo from the administrator:
+# The official hold music is here: https://www.youtube.com/watch?v=ssgm5rUpgUs
 User-agent: *
 Allow: /
