@@ -1,3 +1,4 @@
 # A bonus awaits the curious at /Yassir-Dardar-Writeups/surprise/
 User-agent: *
-Allow: /
+Allow: /dance
+/surprise
