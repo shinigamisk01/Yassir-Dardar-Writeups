@@ -1,0 +1,48 @@
+---
+title: "Room or challenge name"
+date: 2026-01-01
+platform: TryHackMe
+difficulty: Beginner
+category: Web
+description: "A short, spoiler-free summary of the room and the skills it covers."
+cover: /assets/images/room-name-cover.png
+cover_alt: "Describe the screenshot"
+cover_caption: "Optional caption for your cover image."
+---
+
+> **Spoilers ahead.** This walkthrough contains the solution path. Try the room first if you want to solve it yourself.
+
+## Overview
+
+What is the goal of the room? What concepts or techniques will this cover?
+
+## Reconnaissance
+
+Describe what you checked and why. Put commands in fenced code blocks:
+
+```bash
+nmap -sC -sV -oN scans/initial.txt TARGET_IP
+```
+
+## Enumeration
+
+Explain the evidence you found. To add a screenshot, put it in `assets/images/` and reference it like this:
+
+![Caption describing the screenshot]({{ '/assets/images/room-name-enum.png' | relative_url }})
+
+## Exploitation
+
+Document the steps and explain what each result tells you. Redact real credentials, tokens, and personal data.
+
+## Privilege escalation
+
+Add the steps that apply to this room, or remove this section.
+
+## Takeaways
+
+- What clue mattered most?
+- What would you do differently next time?
+
+## References
+
+- [TryHackMe room](https://tryhackme.com/)

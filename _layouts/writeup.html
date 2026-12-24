@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<main class="article-page" id="top"><div class="wrap">
+  <div class="article-top"><a href="{{ '/' | relative_url }}#writeups">← ALL WRITEUPS</a><span>FIELD NOTE / {{ page.date | date: "%Y.%m.%d" }}</span></div>
+  <article><header class="article-header"><div class="article-tags">{% if page.platform %}<span>{{ page.platform | escape }}</span>{% endif %}{% if page.difficulty %}<span>{{ page.difficulty | escape }}</span>{% endif %}{% if page.category %}<span>{{ page.category | escape }}</span>{% endif %}</div>
+    <h1>{{ page.title | escape }}</h1><p class="article-deck">{{ page.description | escape }}</p>
+    <div class="article-byline"><span>BY YASSIR DARDAR</span><span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time> · {{ content | number_of_words | plus: 219 | divided_by: 220 | at_least: 1 }} MIN READ</span></div>
+  </header>
+  {% if page.cover %}<figure class="article-cover"><img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% if page.cover_caption %}<figcaption>{{ page.cover_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}
+  <div class="article-content">{{ content }}</div><div class="article-end"><span>✳</span><p>END OF FIELD NOTE</p></div></article>
+  <div class="article-bottom"><a href="{{ '/' | relative_url }}#writeups">← BACK TO THE NOTEBOOK</a></div>
+</div></main>

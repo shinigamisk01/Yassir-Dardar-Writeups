@@ -1,0 +1,32 @@
+# Site settings
+title: "Yassir Dardar | Security Field Notes"
+description: "TryHackMe writeups, CTF notes, and practical security learning by Yassir Dardar."
+url: "https://shinigamisk01.github.io"
+baseurl: "/Yassir-Dardar-Writeups"
+
+markdown: kramdown
+highlighter: rouge
+permalink: /writeups/:title/
+collections:
+  writeups:
+    output: true
+    permalink: /writeups/:name/
+defaults:
+  - scope:
+      path: ""
+      type: writeups
+    values:
+      layout: writeup
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+
+# Keep the local writing tools out of the published site.
+exclude:
+  - writeup-editor.html
+  - assets/field-core.js
+  - assets/field-editor.js
+  - assets/local-posts.js
+  - work
+  - outputs

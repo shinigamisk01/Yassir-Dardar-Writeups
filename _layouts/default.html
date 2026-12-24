@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}"><meta name="theme-color" content="#0b100e">
+  <title>{% if page.title and page.title != "Home" %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="{{ '/' | relative_url }}" aria-label="Yassir Dardar, home"><span class="brand-symbol">Y<span>D</span></span><span class="brand-name">YASSIR DARDAR<small>SECURITY FIELD NOTES</small></span></a><nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}#about">ABOUT</a><a href="{{ '/' | relative_url }}#toolbox">TOOLBOX</a><a href="{{ '/' | relative_url }}#writeups">WRITING</a></nav><a class="header-button" href="https://github.com/shinigamisk01" target="_blank" rel="noopener">GITHUB <span>↗</span></a></div></header>
+  {{ content }}
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="footer-brand" href="{{ '/' | relative_url }}">YD<span> / </span>FIELD NOTES</a><p>Built with curiosity <span>·</span> Shared with care</p><a class="footer-top" href="#top">BACK TO TOP ↑</a><span class="footer-year">© {{ site.time | date: "%Y" }} YASSIR DARDAR</span></div></footer>
+  <script src="{{ '/assets/browse-notes.js' | relative_url }}"></script>
+  {% if site.goatcounter_code %}
+  <script data-goatcounter="https://{{ site.goatcounter_code }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    (function showTotalVisits() {
+      if (window.goatcounter && window.goatcounter.visit_count) {
+        window.goatcounter.visit_count({ append: '#visitor-count', path: 'TOTAL', no_branding: true });
+      } else {
+        window.setTimeout(showTotalVisits, 100);
+      }
+    }());
+  </script>
+  {% endif %}
+</body>
+</html>
