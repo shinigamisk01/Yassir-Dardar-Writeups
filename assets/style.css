@@ -23,3 +23,4 @@ body::before{content:"";position:fixed;z-index:-1;inset:-24%;pointer-events:none
 
 /* Surprise shortcut */
 .header-actions{display:flex;align-items:center;gap:10px}.surprise-icon{display:grid;place-items:center;width:38px;height:38px;border:1px solid #43553f;background:#18241a;color:var(--green);transition:background .2s,transform .2s}.surprise-icon svg{width:19px;height:19px;fill:currentColor}.surprise-icon:hover,.surprise-icon:focus-visible{background:#293c25;transform:translateY(-2px);outline:1px solid var(--green);outline-offset:2px}@media(max-width:560px){.header-actions{gap:0}.surprise-icon{width:32px;height:32px}.surprise-icon svg{width:16px;height:16px}}@media(prefers-reduced-motion:reduce){.surprise-icon{transition:none}}
+.white-star{color:#fff;background:#202520;border-color:#5c655e}.white-star:hover,.white-star:focus-visible{background:#343d35;outline-color:#fff}
