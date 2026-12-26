@@ -1,0 +1,46 @@
+/* Motion portfolio theme */
+:root{--bg:#080808;--surface:#101010;--surface2:#181818;--line:#303030;--text:#f4f4f0;--muted:#aaa;--dim:#777;--green:#f4f4f0;--mint:#c8c8c8}
+body{background:var(--bg)}
+.site-header{background:#080808ed;border-bottom:1px solid #333;backdrop-filter:blur(16px)}
+.header-inner{width:calc(100% - 64px);max-width:none}
+.brand-symbol{border:1px solid #f4f4f0;border-radius:0;width:40px;height:40px;color:#fff}
+.brand-name{color:#fff}.brand-name small{color:#999}
+.site-header nav a,.header-button{transition:color .2s,background .2s,transform .2s}
+.site-header nav a:hover{color:#fff}
+.header-button{background:#f4f4f0;color:#080808;border-color:#f4f4f0;border-radius:30px}
+.header-button:hover{background:#ccc;color:#080808}
+.motion-hero{position:relative;isolation:isolate;overflow:hidden;min-height:620px;height:calc(100svh - 78px);display:grid;place-items:center;background:#080808;color:#f7f7f2;border-bottom:1px solid #333}
+#halftone,.hero-vignette{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#halftone{z-index:-2}
+.hero-vignette{z-index:-1;background:radial-gradient(ellipse at center,#080808b0 0%,#08080850 27%,transparent 65%)}
+.motion-hero-inner{width:min(950px,90%);text-align:center;display:flex;flex-direction:column;align-items:center;padding:38px 0 54px;animation:hero-arrive .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-mark{width:clamp(115px,17vw,220px);color:#fafaf5;filter:drop-shadow(0 0 24px #ffffff18);margin-bottom:22px;animation:mark-float 6s ease-in-out infinite}
+.hero-mark svg{display:block;width:100%;height:auto}
+.motion-caption,.hero-index{font:500 10px/1.5 var(--mono);letter-spacing:.2em;color:#c5c5c0}
+.motion-caption{display:flex;align-items:center;gap:12px}
+.motion-line{width:26px;height:1px;background:#aaa}
+.motion-hero .hero-name{font:700 clamp(48px,9.4vw,138px)/.94 var(--display);letter-spacing:-.085em;margin:16px 0 0;text-transform:uppercase;color:#f8f8f3}
+.motion-hero .hero-name br{display:none}
+.motion-hero .hero-name em{font-style:normal;color:inherit;margin-left:.13em}
+.motion-hero .hero-role{font:500 clamp(10px,1.1vw,14px)/1.4 var(--mono);letter-spacing:.16em;color:#d1d1ca;margin:20px 0 0}
+.motion-hero .hero-lede{max-width:560px;color:#b9b9b2;font:400 clamp(15px,1.3vw,19px)/1.55 var(--body);margin:12px auto 0}
+.motion-hero .hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.motion-hero .button{border-radius:30px;padding:12px 22px;transition:transform .22s,background .22s}
+.motion-hero .button:hover{transform:translateY(-3px)}
+.motion-hero .button-primary{background:#f4f4f0;color:#080808;border:1px solid #f4f4f0}
+.motion-hero .button-quiet{background:#111b;color:#f4f4f0;border:1px solid #666}
+.hero-index{position:absolute;bottom:20px;left:32px;right:32px;border-top:1px solid #ffffff50;padding-top:12px;display:flex;justify-content:space-between;color:#aaa;letter-spacing:.12em}
+.section-label,.micro-label,.eyebrow{color:#aaa}
+.writeup-card,.service-card,.empty-state,.tool-list>div{transition:background .25s,border-color .25s,transform .25s}
+.writeup-card:hover,.service-card:hover{border-color:#888;transform:translateY(-3px)}
+.reveal-ready{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal-ready.revealed{opacity:1;transform:none}
+@keyframes hero-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes mark-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media(max-width:760px){.header-inner{width:calc(100% - 32px)}.motion-hero{height:calc(100svh - 66px);min-height:520px}.motion-hero .hero-name{font-size:clamp(39px,10vw,75px)}.hero-index{left:16px;right:16px;font-size:9px}.motion-hero-inner{width:94%}.hero-mark{margin-bottom:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-ready{opacity:1;transform:none}}
+
+/* Keep the complete interface monochrome, including the existing sections. */
+:root{--bg:#080808;--surface:#101010;--surface2:#181818;--line:#303030;--text:#f4f4f4;--muted:#aaa;--dim:#777;--green:#f4f4f4;--mint:#c8c8c8}
+html{filter:grayscale(1)}
+::selection{background:#fff;color:#080808}

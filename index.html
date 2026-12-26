@@ -3,29 +3,25 @@ layout: default
 title: Home
 ---
 <main id="top">
-  <section class="hero wrap">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="live-dot"></span> CYBERSECURITY LEARNER <span class="eyebrow-divider">/</span> TRYHACKME</p>
+  <section class="motion-hero" aria-label="Yassir Dardar portfolio introduction">
+    <canvas id="halftone" aria-hidden="true"></canvas>
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="motion-hero-inner">
+      <div class="hero-mark" aria-hidden="true">
+        <svg viewBox="0 0 220 120" fill="currentColor">
+          <path d="M4 8h29l27 37L87 8h29L74 68v42H46V68L4 8Z"/>
+          <path fill-rule="evenodd" d="M111 8h43c38 0 62 20 62 51s-24 51-62 51h-43V8Zm28 24v54h15c21 0 33-10 33-27s-12-27-33-27h-15Z"/>
+        </svg>
+      </div>
+      <div class="motion-caption"><span class="motion-line"></span> PERSONAL FIELD NOTES <span class="motion-line"></span></div>
       <h1 class="hero-name">Yassir<br><em>Dardar.</em></h1>
       <p class="hero-role">CYBERSECURITY LEARNER <span>·</span> TRYHACKME WRITEUPS</p>
       <p class="hero-lede">I explore security labs, follow the evidence, and share what I learn through practical CTF writeups.</p>
-      <div class="hero-actions"><a class="button button-primary" href="#writeups">Read my writeups <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="https://github.com/shinigamisk01" target="_blank" rel="noopener">GitHub profile <span aria-hidden="true">↗</span></a></div>
-{% if site.goatcounter_code %}      <div class="visitor-widget"><span class="visitor-mark" aria-hidden="true">◉</span><div class="visitor-copy"><span class="micro-label">FIELD NOTE VISITS</span>{% if site.goatcounter_code %}<strong id="visitor-count">Loading total…</strong><small>VISITS TO THIS SITE</small>{% else %}<strong>Counter not connected</strong><small>Add a GoatCounter code in _config.yml to show visits.</small>{% endif %}</div></div>{% endif %}
-      <div class="hero-foot"><span>LEARN IN PUBLIC</span><span>·</span><span>WRITE IT DOWN</span><span>·</span><span>STAY ETHICAL</span></div>
+      <div class="hero-actions"><a class="button button-primary" href="#writeups">Explore writeups <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="#about">About me <span aria-hidden="true">↗</span></a></div>
+      {% if site.goatcounter_code %}<div class="visitor-widget"><span class="visitor-mark" aria-hidden="true">◉</span><div class="visitor-copy"><span class="micro-label">FIELD NOTE VISITS</span><strong id="visitor-count">Loading total…</strong><small>VISITS TO THIS SITE</small></div></div>{% endif %}
     </div>
-    <div class="hero-visual" aria-label="Decorative terminal showing a security learning session" role="img">
-      <div class="visual-grid"></div><div class="ring ring-one"></div><div class="ring ring-two"></div>
-      <div class="terminal"><div class="terminal-top"><div class="traffic"><i></i><i></i><i></i></div><span>yassir / field-notes</span><span class="terminal-live">● LEARNING</span></div><div class="terminal-body">
-        <p><b>01</b><span class="prompt">$</span> whoami</p><strong>Yassir Dardar</strong>
-        <p><b>02</b><span class="prompt">$</span> current_focus</p><strong class="cyan">tryhackme · ctf · web</strong>
-        <p><b>03</b><span class="prompt">$</span> objective</p><strong class="green">learn, document, repeat<span class="cursor">_</span></strong>
-        <div class="terminal-rule"></div><span class="terminal-caption">A NOTEBOOK OF HANDS-ON LEARNING <span>✳</span></span>
-      </div></div>
-      <div class="float-chip chip-top"><span>01</span> RESEARCH</div><div class="float-chip chip-bottom"><span>02</span> DOCUMENT</div><div class="visual-coordinate">FIELD LOG<br>UPDATED AS I LEARN</div>
-    </div>
-    <a class="hero-scroll" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    <div class="hero-index" aria-hidden="true"><span>YD / 001</span><span>SCROLL TO EXPLORE ↓</span></div>
   </section>
-
   <section class="intro section" id="about"><div class="wrap">
     <div class="section-label"><span>01</span> ABOUT <span class="label-line"></span><span class="entry-count">A PRACTICE IN PROGRESS</span></div>
     <div class="intro-grid"><h2>Understand the system.<br><em>Record the lesson.</em></h2><div class="intro-copy"><p>I’m building my cybersecurity skills one lab at a time. I like the process: noticing what’s exposed, testing a careful hypothesis, and connecting the clues.</p><p>This site is my learning log. Each writeup captures the steps, tools, and takeaways so I can revisit them and help others learn too.</p><div class="tag-row"><span>TRYHACKME</span><span>CTF</span><span>WEB SECURITY</span><span>LINUX</span><span>RECON</span></div></div></div>
